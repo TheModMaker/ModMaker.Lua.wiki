@@ -16,6 +16,6 @@ ModMaker.Lua is an extension library for .NET that loads, manages, and executes 
 * Dynamic binding.
 
 # Contents
-* [Getting Started](Getting-Started)
-* [Changes](Changes)
-* [Lua Coding](Lua)
+* [Getting Started](/Getting-Started)
+* [Changes](/Changes)
+* [Lua Coding](/Lua)
