@@ -17,5 +17,7 @@ ModMaker.Lua is an extension library for .NET that loads, manages, and executes 
 
 # Contents
 * [Getting Started](https://github.com/TheModMaker/ModMaker.Lua/wiki/Getting-Started)
+* [Maintaining Visibility](https://github.com/TheModMaker/ModMaker.Lua/wiki/Maintaining-Visibility)
+* [Environment](https://github.com/TheModMaker/ModMaker.Lua/wiki/Environment)
+* [Lua Coding](https://github.com/TheModMaker/ModMaker.Lua/wiki/Lua-Code)
 * [Changes](https://github.com/TheModMaker/ModMaker.Lua/wiki/Changes)
-* [Lua Coding](https://github.com/TheModMaker/ModMaker.Lua/wiki/Lua)
