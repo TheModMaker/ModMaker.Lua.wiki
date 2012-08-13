@@ -1,4 +1,4 @@
-ModMaker.Lua is an extension library for .NET that loads, manages, and executes Lua code. This library was completely written from scratch according to the Lua 5.2 Language Definition. This library was designed to be simple to use. There is no stack manipulation, no managing of user-data values, and no complex function registration. This library does all the work. This library requires no rights by itself; however, it will demand rights based on what the hosting environment allows.However, there were some changes (see [Changes](Changes)) that were made to make it work with .NET.
+ModMaker.Lua is an extension library for .NET that loads, manages, and executes Lua code. This library was completely written from scratch according to the [Lua 5.2 Language Definition](http://www.lua.org/manual/5.2/). This library was designed to be simple to use. There is no stack manipulation, no managing of user-data values, and no complex function registration. This library does all the work. This library requires no rights by itself; however, it will demand rights based on what the hosting environment allows.However, there were some changes (see [Changes](Changes)) that were made to make it work with .NET.
 
 # Features
 * Simple design.
@@ -13,4 +13,9 @@ ModMaker.Lua is an extension library for .NET that loads, manages, and executes 
    * Accepts any method signature.
    * Return multiple values to Lua.
    * Access static and instance members of .NET types. 
-* Dynamic binding. 
+* Dynamic binding.
+
+# Contents
+* [Getting Started](Getting-Started)
+* [Changes](Changes)
+* [Lua Coding](Lua)
