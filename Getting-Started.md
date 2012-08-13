@@ -16,3 +16,5 @@ Full example:
     lua.Register(typeof(T));
     LuaChunk chunk = lua.Load("file.lua");
     chunk.Execute();
+
+Next: [Maintaining Visibility](Maintaining-Visibility)
