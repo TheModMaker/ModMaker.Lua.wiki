@@ -36,7 +36,7 @@ This section describes the changes made to the libraries. These may only me inte
 
 ## String
 
-This library uses System.String to manipulate strings, so it supports Unicode charecters and assumes multi-byte chars. Indexes are the same as in the Language Definition, 1 is the first letter and negative incidies count from the end of the string (i.e. -1 is the last char). Indicies also refer to the char index, not the byte index. If you do not include LuaLibraries.String in LuaSettings, the global string will point to System.String and will allow you to call the static members in it (see [Maintaining Visibility](Visibility)).
+This library uses System.String to manipulate strings, so it supports Unicode charecters and assumes multi-byte chars. Indexes are the same as in the Language Definition, 1 is the first letter and negative incidies count from the end of the string (i.e. -1 is the last char). Indicies also refer to the char index, not the byte index. If you do not include LuaLibraries.String in LuaSettings, the global string will point to System.String and will allow you to call the static members in it (see [Maintaining Visibility](Maintaining-Visibility)).
 
 **string.char** - Allows surrogate pairs by specifying them as an integer as in char.
 
