@@ -3,3 +3,5 @@ When a type is registered to Lua, all members (both static and instance) that ar
 First, use LuaIgnoreAttribute. When applied to a member, that member will not be accessible within Lua. When applied to a type, none of it's members will be accessible, but the value can exist within Lua so it can be passed back to .NET. LuaIgnoreAttribute is not inherited, so a derived type will be visible by default.
 
 Second, return ReturnInfo. When a delegate returns ReturnInfo, it is converted into a LuaUserData object that exists in Lua. This makes only certain members accessible within Lua. If a LuaUserData is passed back to .NET, the underlying value is passed. ReturnInfo defines which members can be accessed, any other member will not be. The constructor ReturnInfo(bool) defines whether all members can be access, true will be the same as passing the value normally, false will make none of the members visible. The constructor ReturnInfo(params string[]) accepts a params array of member names that can be accessed. This applies to methods, properties, fields, and operators (see .NET's definition of operator names).
+
+Next: [Environment](Environment)
