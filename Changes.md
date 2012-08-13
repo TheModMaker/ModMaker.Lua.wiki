@@ -6,7 +6,7 @@ This section describes the changes made to the code language. Because Lua is a d
 
 ## Overloads
 
-.NET allows for two methods to have the same name and perform different tasks, asuming that their signatures are different. However, Lua does not technically allow this. So when you try to call a user-defined method (see [Lua Code](Lua)) from Lua code, the Library has to determine which method to actually call. When two methods match the given parameters, then an AmbiguousMatchException is thrown. To allow the user to call a specific overload of a method, there was a change to the language. The grave charecter (`) is used in method calls to define a specific overload. After the name of the method, place a grave followed by the index of the overload:
+.NET allows for two methods to have the same name and perform different tasks, asuming that their signatures are different. However, Lua does not technically allow this. So when you try to call a user-defined method (see [Lua Code](Lua-Code)) from Lua code, the Library has to determine which method to actually call. When two methods match the given parameters, then an AmbiguousMatchException is thrown. To allow the user to call a specific overload of a method, there was a change to the language. The grave charecter (`) is used in method calls to define a specific overload. After the name of the method, place a grave followed by the index of the overload:
 
     var.Call`3(2, nil)
 
